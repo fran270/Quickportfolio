@@ -1,0 +1,85 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title> Crear Portfolio </ion-title>
+    <ion-buttons slot="end">
+      <ion-note>Paso 1/4</ion-note>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+   <!-- Progress -->
+   <div class="progress-wrapper">
+    <div class="step active"></div>
+    <div class="line active"></div>
+
+    <div class="step"></div>
+    <div class="line"></div>
+
+    <div class="step"></div>
+    <div class="line"></div>
+
+    <div class="step"></div>
+  </div>
+
+  <!-- Título -->
+  <div class="section-title">
+    <h2>Paso 1: Información básica</h2>
+  </div>
+
+  <ion-progress-bar></ion-progress-bar>
+
+  <ion-label>Nombre completo *</ion-label>
+  <ion-input placeholder="Francisco Jose Crespo..."></ion-input>
+
+  <ion-label>Rol profesional *</ion-label>
+  <ion-input placeholder="Desarrollador Full Stack"></ion-input>
+
+  <ion-label>Descripcion breve</ion-label>
+  <ion-textarea placeholder="Escribe sobre ti..."></ion-textarea>
+
+  <ion-label>Foto perfil</ion-label><br>
+  <input type="file" accept="image/*" /><br>
+  Subir Foto
+
+  <ion-button expand="block" size="large" class="next-btn" routerLink="/crear-portfolio/paso-2">Siguiente</ion-button>
+
+  <div class="section-title">
+    <h2>Paso 2: Experiencia</h2>
+  </div>
+
+  <div class="section-title">
+    <h2>Paso 3: Proyectos</h2>
+  </div>
+
+  <ion-label>Nombre del proyecto:</ion-label>
+  <ion-textarea>Introduce una breve descripcion:</ion-textarea>
+
+  <div class="section-title">
+    <h2>Paso 4: Habilidades y contacto</h2>
+  </div>
+
+  <ion-label>Habilidades:</ion-label>
+  <ion-textarea></ion-textarea>
+
+  <ion-label>Email:</ion-label>
+  <ion-input placeholder="Introduzca su email:"></ion-input>
+
+  <ion-label>Telefono:</ion-label>
+  <ion-input placeholder="Introduzca su numero de telefono"></ion-input>
+
+
+
+
+  
+  <ion-progress-bar></ion-progress-bar>
+
+  <iframe></iframe>
+
+  <ion-button color="success" expand="block">
+    <ion-icon name="globe"></ion-icon>
+    Publicar Portfolio
+  </ion-button>
+
+</ion-content>
